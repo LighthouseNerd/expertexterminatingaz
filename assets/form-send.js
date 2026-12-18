@@ -2,7 +2,7 @@
    To change where requests are emailed, edit ONLY the address below. */
 (function () {
   "use strict";
-  var FORM_DESTINATION_EMAIL = "expertexterminatingaz@gmail.com"; // <-- swap in Gregg's email here later
+  var FORM_DESTINATION_EMAIL = "Expert.gregg@gmail.com"; // Inspection requests are emailed here
   var ENDPOINT = "https://formsubmit.co/ajax/" + FORM_DESTINATION_EMAIL;
   var SUBJECT = "New Termite Inspection Request — Expert Exterminating";
 
