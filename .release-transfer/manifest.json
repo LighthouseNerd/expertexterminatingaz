@@ -1,0 +1,42 @@
+{
+  "assets/fonts/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2": {
+    "encoded": ".release-transfer/0.b64",
+    "sha256": "3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8"
+  },
+  "assets/fonts/barlow-condensed-latin-800-normal-BKzMuPgK.woff2": {
+    "encoded": ".release-transfer/1.b64",
+    "sha256": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce"
+  },
+  "assets/fonts/source-sans-3-latin-400-normal-DQi5PRDE.woff2": {
+    "encoded": ".release-transfer/2.b64",
+    "sha256": "0f73f35e08cde0a2f10c109c6e01d71459d97e4099ecd9a50f1b6c0209e4de2b"
+  },
+  "assets/fonts/source-sans-3-latin-600-normal-DeckBYAU.woff2": {
+    "encoded": ".release-transfer/3.b64",
+    "sha256": "14527d193b0e30bc32ef931549a246cdfd286573bb12869b7e052b8101a39d38"
+  },
+  "assets/fonts/source-sans-3-latin-700-normal-CkzU-mV9.woff2": {
+    "encoded": ".release-transfer/4.b64",
+    "sha256": "ae35266f2ab0d5314ff9a04127931eb26c793e4f1269bb240046d4d2db4b7bb1"
+  },
+  "assets/img/drywood-pellets.jpg": {
+    "encoded": ".release-transfer/5.b64",
+    "sha256": "66450d06e8fd2843cb4eaab1756e2c69de9a3a69d7f56e8f8708741da9a83471"
+  },
+  "assets/img/hero-home-shield.jpg": {
+    "encoded": ".release-transfer/6.b64",
+    "sha256": "f2a2a96b1c24a41a50a98b00be3189af2454416bb4bb6bb6745c5e63d5bda4fb"
+  },
+  "assets/img/inspector-truck-scene.jpg": {
+    "encoded": ".release-transfer/7.b64",
+    "sha256": "439ca8c51c521d0220d97b5d497b4f93e95556d92208e9bdfc4d976772718475"
+  },
+  "assets/img/mud-tubes.jpg": {
+    "encoded": ".release-transfer/8.b64",
+    "sha256": "f3677478c55c78145a867779a19ee3d3a1b831e64fceb4c564658928a9643dab"
+  },
+  "favicon.ico": {
+    "encoded": ".release-transfer/9.b64",
+    "sha256": "1171f0d281068d1e35c93844dad8fa2cd217aa3fbc225ca6beb76330fe274a69"
+  }
+}
